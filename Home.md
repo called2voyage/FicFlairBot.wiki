@@ -6,6 +6,7 @@
 
  * Python 3.5+
  * PRAW 6.5+
+ * prawutils 1.0.0
  * Reddit account with mod privileges on the target subreddit(s)
 
 ## Summary
